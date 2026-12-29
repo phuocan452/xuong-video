@@ -1,10 +1,10 @@
-name = "xuongvideo"
+name = "scriptdeck"
 main = "src/worker.js"
 compatibility_date = "2025-01-01"
 workers_dev = true
 
 [vars]
-REPO = "phuocan452/xuong-video"
+REPO = "phuocan452/scriptdeck"
 # Nhánh của kho Phim-hay dùng để dựng phim hoạt hình 2D
 PH_REF = "main"
 
